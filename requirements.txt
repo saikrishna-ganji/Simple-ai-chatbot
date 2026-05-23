@@ -1,0 +1,2 @@
+# This command will save the current state of your virtual environment's installed packages to a file named requirements.txt. You can use this file to recreate the same environment later by running pip install -r requirements.txt.
+pip freeze > requirements.txt
